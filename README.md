@@ -78,7 +78,7 @@ This indicates that deck elixir cost alone is a poor predictor of winning — lo
 
 1. Download a single day's match file from the [Clash Royale Season 18 Ladder Dataset](https://www.kaggle.com/datasets/bwandowando/clash-royale-season-18-dec-0320-dataset) on Kaggle (or use a Kaggle Notebook to sample it directly)
 2. Also download `CardMasterListSeason18` from the same dataset for card names
-3. Run `Clash_Royale_Dataset_Analysis.ipynb` — all cleaning, transformation, and analysis steps are included in order
+3. Run `Clash-Royale-Dataset-Analysis.ipynb` — all cleaning, transformation, and analysis steps are included in order
 
 ## What I'd Explore Next
 
