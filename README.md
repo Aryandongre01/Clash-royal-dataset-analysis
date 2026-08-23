@@ -55,7 +55,7 @@ Cards with fewer than 500 total matches were filtered out (to avoid misleading r
 | Hunter | 54.71% | 23,465 |
 | Barbarian Barrel | 54.19% | 37,011 |
 
-![Top 10 cards by win rate](media/image1.png)
+![Top 10 cards by win rate](/kaggle/working/win_rate_chart.png)
 
 The sample-size filter made a big difference here — without it, many cards reported artificially high win rates (even as high as 100%) largely because they only appeared in a handful of games. This filter ensures the leaderboard only reflects cards with a sufficient number of games to be statistically reliable.
 
@@ -63,7 +63,7 @@ The sample-size filter made a big difference here — without it, many cards rep
 
 The average difference between the winner's elixir average and the loser's elixir average (winner elixir − loser elixir) was -0.02 — essentially zero — with a distribution roughly symmetric around zero, ranging from -4 to +4.1.
 
-![Distribution of elixir difference between winner and loser](media/image2.png)
+![Distribution of elixir difference between winner and loser](/kaggle/working/elixir_diff_histogram.png)
 
 This indicates that deck elixir cost alone is a poor predictor of winning — low-cost "cycle" decks and high-cost heavy decks won at roughly equal rates overall. Other factors (card synergy, player skill, specific card win rates) likely matter more than the raw cost of the deck.
 
